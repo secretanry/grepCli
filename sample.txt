@@ -1,0 +1,13 @@
+This is a sample text file for testing the grep utility.
+It contains various types of content to demonstrate different features.
+Some lines contain the word error in different contexts.
+ERROR messages are important for debugging.
+Some lines have numbers like 123 and 456.
+There are also lines with special characters like @#$%^&*().
+The word "line" appears multiple times in this file.
+Some lines are longer than others to test different scenarios.
+This line contains both error and warning in the same sentence.
+Another line with ERROR in uppercase.
+Some lines end with punctuation marks!
+And some don't have any special content at all.
+This is the last line of the sample file.
